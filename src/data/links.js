@@ -1,6 +1,6 @@
 export const links = {
   github: 'https://github.com/EastAfricaOSS',
-  discord: '#',
+  discord: 'https://discord.gg/FZ8rEHVwY',
   whatsapp: '#',
   x: '#',
   linkedin: '#',
