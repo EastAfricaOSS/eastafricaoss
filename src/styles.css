@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply box-border;
+  }
+
+  body {
+    @apply m-0 bg-bg font-sans leading-relaxed text-cream;
+  }
+
+  a {
+    @apply text-ochre-light no-underline;
+  }
+
+  h1,
+  h2,
+  h3 {
+    @apply leading-tight;
+  }
+
+  h1 {
+    @apply m-0 mb-2 text-[2.4rem];
+  }
+
+  h2 {
+    @apply mt-8;
+  }
+}
