@@ -35,8 +35,15 @@ GitHub Actions runs the same checks for pushes and pull requests.
 - `src/components/` contains shared layout, footer, and home page sections.
 - `src/data/links.js` contains community and social links.
 - `src/data/projects.js` and `src/data/events.js` contain the displayed project and event data.
+- `src/components/SEO.jsx` contains per-page metadata, verification hooks and structured data.
+- `scripts/` prerenders routes and writes the sitemap during the production build.
 - `public/` contains the site logo, favicon, and image assets.
 - `src/styles.css` and `tailwind.config.js` configure Tailwind CSS v3.
+
+The production build uses Vite's server-render build to prerender each public route into static HTML, then keeps the client-side React Router app for navigation. This gives crawlers route-specific HTML without replacing the existing Vite/Vercel setup.
+
+Set `VITE_GOOGLE_SITE_VERIFICATION` and/or `VITE_BING_SITE_VERIFICATION` to the verification tokens supplied by those services.
+Set `VITE_PLAUSIBLE_DOMAIN` to enable privacy-friendly Plausible analytics; analytics remains disabled when the variable is unset.
 
 ## Contributing
 

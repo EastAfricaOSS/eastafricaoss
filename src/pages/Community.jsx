@@ -1,4 +1,5 @@
 import { links } from '../data/links.js'
+import SEO from '../components/SEO.jsx'
 
 const ways = [
   ['Join the Discord', 'Chat in real time with developers and security people across the region.', links.discord, 'Join Discord'],
@@ -10,6 +11,11 @@ const ways = [
 export default function Community() {
   return (
     <section className="mx-auto max-w-[1000px] px-6 pb-12 pt-8">
+      <SEO
+        title="Join the East Africa Open Source Community"
+        description="Join EastAfricaOSS to learn, contribute and connect with open source developers and security practitioners across East Africa."
+        path="/community"
+      />
       <h1>Get involved</h1>
       <p className="max-w-[640px] text-[1.15rem] text-muted">There are many ways to be part of EastAfricaOSS. Choose the one that fits you.</p>
       <div className="mt-4 grid grid-cols-[repeat(auto-fill,minmax(260px,1fr))] gap-4">

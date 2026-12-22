@@ -4,22 +4,28 @@ const items = [
   {
     no: '01',
     title: 'Rooted in the region',
-    image: '/open.jfif',
+    image: '/open.webp',
     imageAlt: 'EastAfricaOSS community in the region',
-    text: 'EastAfricaOSS brings together developers, students, designers and security practitioners from Uganda, Kenya, Tanzania, Rwanda, Burundi and neighbouring countries. The talent to build world-class software already lives here. What it needs is a community that connects it.'
+    width: 642,
+    height: 350,
+    text: 'EastAfricaOSS brings together developers, students, designers and security practitioners from Uganda, Kenya, Tanzania and beyond. The talent to build world-class software already lives here. What it needs is a community that connects it.'
   },
   {
     no: '02',
     title: 'Why we exist',
-    image: '/open1.jfif',
+    image: '/open1.webp',
     imageAlt: 'People learning and supporting each other',
+    width: 638,
+    height: 480,
     text: 'Many capable people never take their first step into open source because they lack a mentor, a clear starting point or a network. We remove those barriers by pairing newcomers with experienced contributors, running practical sessions and keeping our doors open to every skill level.'
   },
   {
     no: '03',
     title: 'What we build together',
-    image: '/open2.jfif',
+    image: '/open2.webp',
     imageAlt: 'Community members building open source projects together',
+    width: 547,
+    height: 365,
     text: 'Our members create open and secure software for real needs, from education and health to finance and public services. Every project follows good security practice from its first commit, and every contributor is supported until their first pull request is merged.'
   }
 ]
@@ -123,6 +129,10 @@ export default function WhatIs() {
               key={activeItem.image}
               src={activeItem.image}
               alt={activeItem.imageAlt}
+              width={activeItem.width}
+              height={activeItem.height}
+              loading="lazy"
+              decoding="async"
               className="h-[360px] w-full object-cover transition-opacity duration-500 sm:h-[460px]"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-bg/90 via-transparent to-transparent" />

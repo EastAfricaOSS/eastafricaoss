@@ -60,6 +60,7 @@ export default function Footer() {
           <input
             type="email"
             required
+            aria-label="Email address for community updates"
             className="min-w-0 flex-1 rounded-lg border border-input-border bg-bg px-4 py-[.8rem] text-base text-cream"
             placeholder="Enter your email"
             value={email}

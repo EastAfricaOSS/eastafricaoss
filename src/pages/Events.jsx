@@ -1,4 +1,6 @@
 import { events } from '../data/events.js'
+import SEO from '../components/SEO.jsx'
+import { eventSchemas } from '../seo/structuredData.js'
 
 const today = new Date().toISOString().slice(0, 10)
 
@@ -23,6 +25,12 @@ export default function Events() {
   const past = events.filter((e) => e.date < today)
   return (
     <section className="mx-auto max-w-[1000px] px-6 pb-12 pt-8">
+      <SEO
+        title="EastAfricaOSS Events | Community Learning"
+        description="Find confirmed EastAfricaOSS meetups, workshops and online sessions for open source and software security in East Africa."
+        path="/events"
+        schemas={eventSchemas}
+      />
       <h1>Events</h1>
       <h2>Upcoming</h2>
       <List items={upcoming} />

@@ -16,7 +16,7 @@ export default function Layout() {
           <img src="/logo.svg" alt="" width="36" height="36" className="rounded-lg" />
           <span>EastAfricaOSS</span>
         </Link>
-        <nav className="flex flex-wrap items-center gap-5">
+        <nav aria-label="Main navigation" className="flex flex-wrap items-center gap-5">
           {nav.map(([to, label]) => (
             <NavLink
               key={to}
@@ -29,7 +29,7 @@ export default function Layout() {
           <Link to="/community" className="mt-2 inline-block rounded-lg border-2 border-ochre bg-ochre px-[.9rem] py-[.4rem] font-semibold text-cream hover:border-ochre-light hover:bg-ochre-light">Join Us</Link>
         </nav>
       </header>
-      <main><Outlet /></main>
+      <main id="main-content"><Outlet /></main>
       <Footer />
     </>
   )

@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom'
 import WhatIs from '../components/WhatIs.jsx'
+import SEO from '../components/SEO.jsx'
 
 const cards = [
   ['Build together', 'Pick up an issue, review a pull request or start a new project with people across the region.'],
@@ -10,6 +11,11 @@ const cards = [
 export default function Home() {
   return (
     <>
+      <SEO
+        title="EastAfricaOSS | Open Source in East Africa"
+        description="EastAfricaOSS connects developers and security practitioners across East Africa to learn, contribute to open source, and build secure software."
+        path="/"
+      />
       <section className="mx-auto flex min-h-[calc(100svh-69px)] w-full max-w-[1280px] flex-wrap items-center justify-center gap-10 px-6 py-10 lg:gap-16">
         <img
           src="/logo.svg"

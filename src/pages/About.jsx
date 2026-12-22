@@ -1,3 +1,5 @@
+import SEO from '../components/SEO.jsx'
+
 const values = [
   ['Open by default', 'We share code, knowledge and decisions in the open so trust can grow.'],
   ['Secure by design', 'Security and privacy are part of every project from the start.'],
@@ -8,6 +10,11 @@ const values = [
 export default function About() {
   return (
     <section className="mx-auto max-w-[760px] px-6 pb-12 pt-8">
+      <SEO
+        title="About EastAfricaOSS | Our Open Source Community"
+        description="Learn about EastAfricaOSS, a welcoming open source and security community connecting people across Uganda, Kenya, Tanzania, and the wider region."
+        path="/about"
+      />
       <h1>About us</h1>
       <p className="max-w-[640px] text-[1.15rem] text-muted">
         EastAfricaOSS is a community that helps East African developers contribute to open source

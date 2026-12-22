@@ -1,21 +1,20 @@
-import { Routes, Route } from 'react-router-dom'
-import Layout from './components/Layout.jsx'
-import Home from './pages/Home.jsx'
-import About from './pages/About.jsx'
-import Projects from './pages/Projects.jsx'
-import Events from './pages/Events.jsx'
-import Community from './pages/Community.jsx'
+import { lazy, Suspense } from 'react'
+import { SpeedInsights } from '@vercel/speed-insights/react'
+import AppRoutes from './AppRoutes.jsx'
+
+const Home = lazy(() => import('./pages/Home.jsx'))
+const About = lazy(() => import('./pages/About.jsx'))
+const Projects = lazy(() => import('./pages/Projects.jsx'))
+const Events = lazy(() => import('./pages/Events.jsx'))
+const Community = lazy(() => import('./pages/Community.jsx'))
 
 export default function App() {
   return (
-    <Routes>
-      <Route element={<Layout />}>
-        <Route path="/" element={<Home />} />
-        <Route path="/about" element={<About />} />
-        <Route path="/projects" element={<Projects />} />
-        <Route path="/events" element={<Events />} />
-        <Route path="/community" element={<Community />} />
-      </Route>
-    </Routes>
+    <>
+      <Suspense fallback={<p className="p-6 text-muted">Loading page…</p>}>
+        <AppRoutes pages={{ Home, About, Projects, Events, Community }} />
+      </Suspense>
+      <SpeedInsights />
+    </>
   )
 }
